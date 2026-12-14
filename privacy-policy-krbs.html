@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad / Privacy Policy — KRBS Radar</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0e14;
+      --surface: #131920;
+      --surface-alt: #18212b;
+      --border: #233140;
+      --accent: #00ff9c;
+      --cyan: #00e5ff;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 24px;
+    }
+    nav.lang-nav {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    nav.lang-nav a {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    nav.lang-nav a:hover {
+      border-color: var(--accent);
+    }
+    h1 {
+      color: var(--accent);
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+    h2 {
+      color: var(--cyan);
+      margin-top: 28px;
+      font-size: 1.12rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--cyan);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+    }
+    code {
+      background: #1b242f;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--accent);
+      font-size: 0.88em;
+    }
+    .lang-divider {
+      margin: 44px 0 32px;
+      border: 0;
+      border-top: 2px dashed var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="lang-nav" aria-label="Idioma / Language">
+      <a href="#es">Español (ES)</a>
+      <a href="#en">English (EN)</a>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- ESPAÑOL                                                               -->
+    <!-- ===================================================================== -->
+    <section id="es" lang="es">
+      <h1>Política de Privacidad — KRBS Radar: Track Detector</h1>
+      <div class="meta">
+        <strong>Responsable del tratamiento:</strong> OrbiCore Labs (España, Unión Europea)<br />
+        <strong>Aplicación:</strong> KRBS Radar: Track Detector (<code>com.krbs.radar</code>)<br />
+        <strong>Correo de contacto y privacidad:</strong> <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a><br />
+        <strong>URL oficial:</strong> <a href="https://orbicorelabs.github.io/privacy-policy-krbs.html">https://orbicorelabs.github.io/privacy-policy-krbs.html</a><br />
+        <strong>Última actualización:</strong> 14 de diciembre de 2026
+      </div>
+
+      <h2>1. Procesamiento local (Offline-First), alcance del Responsable y datos</h2>
+      <p>
+        <strong>KRBS Radar: Track Detector</strong> está diseñada para operar de forma local en tu dispositivo Android sin cuentas de usuario ni servidores propios de OrbiCore Labs que reciban tus escaneos, historial o ubicación.
+      </p>
+      <p>
+        <strong>Alcance estricto de responsabilidad:</strong> OrbiCore Labs no accede, recopila ni almacena datos de escaneos RF, ubicaciones GPS, identificadores publicitarios ni información bancaria. La intervención de OrbiCore Labs se limita exclusivamente a: (i) integrar los servicios de <strong>Google AdMob / UMP</strong> en la versión gratuita (recabando el consentimiento previo en el dispositivo), (ii) consultar localmente la confirmación de licencia única de <strong>Google Play Billing</strong>, y (iii) atender los correos de soporte enviados a <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <ul>
+        <li><strong>Datos guardados solo en tu dispositivo (SQLite local):</strong> las detecciones de Bluetooth Low Energy (BLE), redes Wi-Fi cercanas y coordenadas GPS asociadas (tablas <code>scanned_devices</code> y <code>wardriving_logs</code>), junto con tus preferencias de la aplicación (<code>system_settings</code>: idioma, URL de webhook opcional y estado de licencia PRO). OrbiCore Labs no tiene acceso alguno a esta base de datos.</li>
+        <li><strong>Datos procesados solo en memoria volátil (no guardados):</strong> las lecturas del magnetómetro (EMF), el estado de la red celular (operador y tecnología 5G/4G/3G/2G) y los resultados del escaneo TCP de tu red local (LAN) se muestran en tiempo real en memoria RAM y <strong>nunca se almacenan en la base de datos SQLite ni se exportan</strong>.</li>
+      </ul>
+
+      <h2>2. Señales RF de terceros, exención doméstica (Art. 2.2.c RGPD) y uso responsable</h2>
+      <p>
+        Para detectar rastreadores desconocidos y analizar el entorno inalámbrico, la aplicación recibe pasivamente tramas públicas de radiofrecuencia emitidas por dispositivos cercanos (direcciones MAC/BSSID, nombres SSID, nombres BLE visibles y alias extraídos localmente). Todo el procesamiento ocurre exclusivamente en tu teléfono bajo tu control directo, sin perfilado ni envío a servidores de OrbiCore Labs.
+      </p>
+      <p>
+        <strong>Exención de uso personal o doméstico y exclusión de responsabilidad:</strong> conforme al <strong>Artículo 2.2.c del RGPD</strong> y al <strong>Artículo 2.2.a de la LOPDGDD</strong>, el tratamiento realizado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas (como la autoprotección y privacidad personal sin difusión a terceros ni fines comerciales) queda fuera del ámbito de aplicación del RGPD. OrbiCore Labs <strong>no almacena datos de terceros ni actúa como responsable</strong> de las capturas RF o ubicaciones procesadas localmente por el usuario. Si decides utilizar la aplicación en un ámbito profesional, auditar redes o exportar/enviar registros a terceros, actúas bajo tu exclusiva responsabilidad y deberás asegurar el cumplimiento normativo y contar con autorización expresa en redes Wi-Fi propias o autorizadas.
+      </p>
+
+      <h2>3. Exportación manual, compartir y Webhook HTTPS opcional</h2>
+      <ul>
+        <li><strong>Exportación CSV/JSON:</strong> solo si pulsas manualmente exportar, la app genera un archivo temporal local en el directorio de caché del sistema para que puedas compartirlo a través de las aplicaciones que tú elijas mediante el selector de Android.</li>
+        <li><strong>Webhook HTTPS opcional:</strong> no existe ningún servidor de destino configurado por defecto. Si introduces manualmente una URL en <em>Ajustes &gt; Webhook de destino</em> (la app exige cifrado <code>https://</code>) y pulsas el botón <code>WEBHOOK</code> en <em>Centinela &gt; Registro Ruta</em>, los registros locales seleccionados se enviarán únicamente al servidor que tú hayas indicado.</li>
+        <li><strong>Integración opcional con Samsung SmartThings:</strong> si pulsas la opción de abrir SmartThings para localizar un Samsung SmartTag compatible, la app puede lanzar la aplicación instalada <code>com.samsung.android.oneconnect</code> en tu dispositivo.</li>
+      </ul>
+
+      <h2>4. Permisos solicitados y finalidad</h2>
+      <ul>
+        <li><strong>Ubicación precisa y aproximada (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> exigida por Android para descubrir dispositivos BLE/Wi-Fi cercanos y correlacionar localmente tu ruta para detectar rastreadores desconocidos que te acompañen. <strong>La app no solicita ni utiliza ubicación en segundo plano (<code>ACCESS_BACKGROUND_LOCATION</code>).</strong></li>
+        <li><strong>Bluetooth cercano (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>):</strong> detección pasiva de dispositivos/balizas BLE cercanas y emisión de alertas sonoras iniciadas manualmente por el usuario mediante protocolos estándar.</li>
+        <li><strong>Wi-Fi cercano, estado de red e Internet (<code>NEARBY_WIFI_DEVICES</code>, <code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>, <code>INTERNET</code>):</strong> listado de puntos de acceso cercanos, lectura local del SSID e IP de tu red Wi-Fi actual para la comprobación TCP en tu red autorizada, carga de anuncios/consentimiento en la versión gratuita, validación de compras con Google Play y envío manual al webhook HTTPS que configures.</li>
+        <li><strong>Notificaciones y servicio en primer plano (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> mostrar una notificación persistente visible mientras mantienes activa manualmente la vigilancia o el registro en ruta, y avisarte si un rastreador desconocido coincide en varios puntos.</li>
+        <li><strong>Estado del teléfono (<code>READ_PHONE_STATE</code>):</strong> lectura exclusivamente local del nombre de operador y generación de red móvil (5G/4G/3G/2G) reportados por el módem Android. <strong>No accede ni recopila IMEI, IMSI, número de teléfono, registro de llamadas ni contactos.</strong></li>
+        <li><strong>Vibración (<code>VIBRATE</code>):</strong> retroalimentación háptica del radar de proximidad y avisos táctiles.</li>
+      </ul>
+
+      <h2>5. Publicidad (Google AdMob), Consentimiento (UMP / TCF v2.2) y transferencias internacionales</h2>
+      <p>
+        La versión gratuita muestra anuncios mediante <strong>Google AdMob</strong> (banners y vídeos bonificados opcionales), operado por <strong>Google Ireland Limited</strong> (EEE, Reino Unido y Suiza) y <strong>Google LLC</strong> (Estados Unidos). Google actúa como responsable independiente de los tratamientos realizados en sus propios sistemas publicitarios y, junto con sus socios, puede tratar identificadores del dispositivo (como el ID de publicidad de Android <code>AD_ID</code>), dirección IP y ubicación aproximada derivada, interacciones con la app y los anuncios, datos técnicos del dispositivo y métricas de diagnóstico para servir y medir publicidad y prevenir fraude. OrbiCore Labs no accede, recopila ni almacena dichos datos.
+      </p>
+      <p>
+        Estos tratamientos pueden implicar transferencias internacionales de datos a Estados Unidos amparadas en el <em>EU-US Data Privacy Framework (DPF)</em> y en las Cláusulas Contractuales Tipo (SCC) aprobadas por la Comisión Europea.
+      </p>
+      <p>
+        En el Espacio Económico Europeo (EEE), Reino Unido y Suiza, KRBS Radar integra la plataforma certificada de gestión de consentimiento de Google (<strong>UMP / TCF v2.2</strong>) antes de cargar anuncios. Cuando la normativa regional resulta aplicable y utilizas la versión gratuita, verás el botón de <em>Opciones de privacidad</em> en <em>Ajustes</em> para revisar o modificar tu consentimiento en cualquier momento.
+      </p>
+      <p>
+        Si adquieres la licencia única <strong>KRBS PRO</strong>, todos los anuncios se desactivan de inmediato y, una vez registrada en caché local, el SDK publicitario de AdMob no se inicializa en los arranques posteriores (en la sesión inicial previa a completar la primera compra o al restaurar una licencia tras reinstalar la app, el SDK puede inicializarse brevemente hasta recibir la confirmación de Google Play).
+      </p>
+      <p>Información y controles obligatorios de Google y sus socios:</p>
+      <ul>
+        <li>Cómo utiliza Google la información de apps que usan sus servicios: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a></li>
+        <li>Política de privacidad de Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+        <li>Proveedores de tecnología publicitaria de Google AdMob: <a href="https://support.google.com/admob/answer/9012903" target="_blank" rel="noopener noreferrer">support.google.com/admob/answer/9012903</a></li>
+        <li>Configuración de personalización de anuncios de Google: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+      </ul>
+
+      <h2>6. Compras integradas (Google Play Billing)</h2>
+      <p>
+        La licencia única vitalicia <code>kbrs_pro_lifetime</code> (<strong>KRBS PRO</strong>) se procesa íntegramente por <strong>Google Play</strong> (Google Ireland Limited / Google LLC) como responsable independiente de la transacción. OrbiCore Labs no accede, recopila ni almacena datos de tarjetas ni información bancaria; la app únicamente consulta a Google Play la confirmación booleana del estado de licencia en tu dispositivo para desbloquear y restaurar las funciones PRO.
+      </p>
+
+      <h2>7. Bases jurídicas del tratamiento (RGPD y LSSI-CE)</h2>
+      <ul>
+        <li><strong>Exención personal o doméstica (Art. 2.2.c RGPD / Art. 2.2.a LOPDGDD):</strong> aplicable al uso privado y sin difusión por parte del usuario de las funciones locales de detección en su propio dispositivo, sobre las cuales OrbiCore Labs no realiza ningún tratamiento.</li>
+        <li><strong>Ejecución del servicio / contrato (Art. 6.1.b RGPD):</strong> verificación local de la compra única <code>kbrs_pro_lifetime</code> mediante Google Play Billing y atención de consultas de soporte.</li>
+        <li><strong>Consentimiento (Art. 6.1.a RGPD y Art. 22.2 LSSI-CE):</strong> integración de anuncios personalizados de Google AdMob (mediante UMP/TCF v2.2) en la versión gratuita y concesión de permisos del sistema en tiempo de ejecución.</li>
+        <li><strong>Interés legítimo (Art. 6.1.f RGPD):</strong> prevención de fraude y medición técnica básica asociada a los anuncios en la versión gratuita.</li>
+        <li><strong>Obligación legal (Art. 6.1.c RGPD):</strong> cumplimiento de obligaciones legales o fiscales aplicables.</li>
+      </ul>
+
+      <h2>8. Plazos de conservación y eliminación de datos</h2>
+      <ul>
+        <li><strong>Historial RF y rutas en SQLite (<code>scanned_devices</code>, <code>wardriving_logs</code>):</strong> se conservan localmente en tu teléfono hasta que pulses <em>Ajustes &gt; Purgar todos los datos</em> o desinstales la aplicación. El análisis anti-rastreo evalúa una ventana deslizante de los últimos 14 días (hasta 20.000 registros), sin borrado automático de registros antiguos.</li>
+        <li><strong>Caché en memoria RAM:</strong> limitada a un máximo de 500 dispositivos y eliminada al limpiar memoria o cerrar la app.</li>
+        <li><strong>Preferencias locales (<code>system_settings</code>):</strong> el idioma, la URL de webhook configurada y el indicador local de licencia PRO se conservan al purgar capturas y se borran al eliminar los datos de la app en Ajustes de Android o desinstalarla.</li>
+        <li><strong>Archivos CSV/JSON exportados:</strong> se crean en el directorio temporal de la app y permanecen allí hasta que Android o el usuario borren la caché de la aplicación.</li>
+        <li><strong>Datos de publicidad y compras (Google AdMob / Google Play):</strong> se conservan conforme a las políticas de retención de Google.</li>
+        <li><strong>Consultas de soporte por correo:</strong> se conservan únicamente el tiempo necesario para responder a tu solicitud y cumplir plazos legales aplicables.</li>
+      </ul>
+
+      <h2>9. Derechos del usuario (RGPD y LOPDGDD)</h2>
+      <p>
+        Puedes ejercer tus derechos de <strong>acceso, rectificación, supresión, limitación del tratamiento, portabilidad</strong> (también disponible directamente mediante exportación local CSV/JSON), <strong>oposición</strong> y <strong>retirada del consentimiento</strong> en cualquier momento escribiendo a <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <p>
+        OrbiCore Labs no adopta decisiones individuales automatizadas con efectos jurídicos sobre los usuarios. Si consideras que el tratamiento de tus datos no se ajusta a la normativa, tienes derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> en <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a> o ante la autoridad de control competente de tu país en el EEE o Reino Unido (ICO).
+      </p>
+
+      <h2>10. Aviso para residentes en Estados Unidos / California (CCPA / CPRA)</h2>
+      <p>
+        En los últimos 12 meses, OrbiCore Labs no ha recopilado datos personales en servidores propios ni ha vendido datos personales por compensación económica. No obstante, en la versión gratuita, Google AdMob y sus socios pueden tratar identificadores de dispositivo (<code>AD_ID</code>), ubicación aproximada derivada de IP e interacciones con anuncios, lo que puede considerarse <em>&ldquo;sharing&rdquo;</em> (publicidad conductual entre contextos) bajo la ley de California (CCPA/CPRA), mientras que Google Play procesa la información de pago de compras integradas.
+      </p>
+      <p>
+        Los residentes en California (y otros estados de EE. UU. con leyes equivalentes) tienen derecho a saber qué datos se tratan, solicitar su eliminación o corrección, no ser discriminados por ejercer sus derechos y optar por no participar en la venta o compartición publicitaria (<em>Opt-Out of Sale/Sharing</em>). Puedes ejercer este opt-out en cualquier momento mediante:
+      </p>
+      <ul>
+        <li>El botón <em>Ajustes &gt; Opciones de privacidad</em> dentro de la app (cuando esté disponible para tu región).</li>
+        <li>Los ajustes de tu dispositivo Android: <em>Ajustes &gt; Privacidad &gt; Anuncios</em> (restablecer o eliminar el ID de publicidad).</li>
+        <li>La configuración de anuncios de Google en <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a>.</li>
+        <li>La actualización a <strong>KRBS PRO</strong> (elimina toda la publicidad) o contactando con <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.</li>
+      </ul>
+
+      <h2>11. Privacidad de menores, seguridad técnica y cambios</h2>
+      <p>
+        <strong>Menores:</strong> KRBS Radar está destinada a un público adulto (18+) y no está dirigida a menores de 13 años (COPPA), menores de 14 años en España (Art. 7 LOPDGDD) ni menores de 16 años en otros Estados del EEE donde aplique dicho umbral. Si detectas que un menor nos ha facilitado datos de contacto, escríbenos a <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a> para eliminarlos de inmediato.
+      </p>
+      <p>
+        <strong>Seguridad:</strong> la aplicación prohíbe tráfico en texto plano (<code>usesCleartextTraffic="false"</code>), desactiva las copias de seguridad automáticas en la nube de Android (<code>allowBackup="false"</code>) y almacena las capturas en el almacenamiento privado aislado de Android sin servidores intermedios.
+      </p>
+      <p>
+        <strong>Cambios en esta política:</strong> podremos actualizar este documento ante cambios legales o técnicos. La versión vigente estará siempre publicada con su fecha de actualización en <a href="https://orbicorelabs.github.io/privacy-policy-krbs.html">https://orbicorelabs.github.io/privacy-policy-krbs.html</a>.
+      </p>
+    </section>
+
+    <hr class="lang-divider" />
+
+    <!-- ===================================================================== -->
+    <!-- ENGLISH                                                               -->
+    <!-- ===================================================================== -->
+    <section id="en" lang="en">
+      <h1>Privacy Policy — KRBS Radar: Track Detector</h1>
+      <div class="meta">
+        <strong>Data Controller:</strong> OrbiCore Labs (Spain, European Union)<br />
+        <strong>Application:</strong> KRBS Radar: Track Detector (<code>com.krbs.radar</code>)<br />
+        <strong>Support &amp; Privacy Contact:</strong> <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a><br />
+        <strong>Official URL:</strong> <a href="https://orbicorelabs.github.io/privacy-policy-krbs.html">https://orbicorelabs.github.io/privacy-policy-krbs.html</a><br />
+        <strong>Last updated:</strong> December 14, 2026
+      </div>
+
+      <h2>1. Local-First Processing, Scope of Responsibility &amp; Data</h2>
+      <p>
+        <strong>KRBS Radar: Track Detector</strong> is designed to operate locally on your Android device without user accounts and without OrbiCore Labs-operated backend servers receiving your scans, history, or location.
+      </p>
+      <p>
+        <strong>Strict Scope of Responsibility:</strong> OrbiCore Labs does not access, collect, or store RF scan data, GPS locations, advertising identifiers, or banking details. OrbiCore Labs' role is strictly limited to: (i) integrating <strong>Google AdMob / UMP</strong> in the free version (collecting prior consent on-device), (ii) checking local entitlement confirmation from <strong>Google Play Billing</strong> for the one-time PRO license, and (iii) replying to support emails sent to <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <ul>
+        <li><strong>Data stored only on your device (local SQLite):</strong> Bluetooth Low Energy (BLE) detections, nearby Wi-Fi networks, and associated GPS coordinates (<code>scanned_devices</code> and <code>wardriving_logs</code> tables), plus your local app preferences (<code>system_settings</code>: language, optional webhook URL, and PRO license status). OrbiCore Labs has no access to this database.</li>
+        <li><strong>Data processed only in volatile memory (never stored):</strong> magnetometer (EMF) readings, cellular network link status (carrier name and 5G/4G/3G/2G technology), and local Wi-Fi (LAN) TCP scan results are processed solely in RAM while the screen is active and are <strong>never saved to SQLite or exported</strong>.</li>
+      </ul>
+
+      <h2>2. Third-Party RF Broadcasts, Household Exemption (Art. 2(2)(c) GDPR) &amp; Responsible Use</h2>
+      <p>
+        To detect unknown trackers and analyze your wireless surroundings, the app passively receives public radio-frequency broadcasts emitted by nearby devices (MAC/BSSID addresses, SSID names, visible BLE names, and locally extracted aliases). All processing runs solely on your phone under your direct control with no OrbiCore Labs server profiling or collection.
+      </p>
+      <p>
+        <strong>Personal/Household Exemption &amp; Disclaimer:</strong> under <strong>Article 2(2)(c) of the GDPR</strong> (and <strong>Article 2.2.a of the Spanish LOPDGDD</strong>), processing carried out by a natural person in the course of a purely personal or household activity (such as personal anti-tracking protection without public dissemination or commercial purposes) falls outside the material scope of the GDPR. OrbiCore Labs <strong>does not store third-party data and is not a data controller</strong> for local RF captures or locations processed on the user's device. If you use the app in a professional context, audit networks, or manually export/transmit records to third parties, you act under your sole responsibility and must ensure legal compliance and explicit authorization on networks you own or are authorized to audit.
+      </p>
+
+      <h2>3. Manual Export, Sharing &amp; Optional HTTPS Webhook</h2>
+      <ul>
+        <li><strong>CSV/JSON Export:</strong> only when you manually tap export, the app writes a temporary file in the system cache directory so you can share it using the Android share sheet with apps of your choice.</li>
+        <li><strong>Optional HTTPS Webhook:</strong> no external destination server is configured by default. If you manually enter a URL under <em>Settings &gt; Destination Webhook</em> (strictly <code>https://</code>) and tap the <code>WEBHOOK</code> button under <em>Sentinel &gt; Route Log</em>, only the selected local records are sent to your chosen endpoint.</li>
+        <li><strong>Optional Samsung SmartThings Launch:</strong> if you choose to open SmartThings to locate or ring a compatible Samsung SmartTag, the app may launch the installed <code>com.samsung.android.oneconnect</code> application on your device.</li>
+      </ul>
+
+      <h2>4. Permissions Requested &amp; Purpose</h2>
+      <ul>
+        <li><strong>Precise &amp; Coarse Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> required by Android for BLE/Wi-Fi scanning and local route correlation to detect unknown trackers following you. <strong>The app does not request or use background location (<code>ACCESS_BACKGROUND_LOCATION</code>).</strong></li>
+        <li><strong>Nearby Bluetooth (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>):</strong> passive detection of nearby BLE devices/trackers and user-initiated sound alerts via standard protocols.</li>
+        <li><strong>Nearby Wi-Fi, Network State &amp; Internet (<code>NEARBY_WIFI_DEVICES</code>, <code>ACCESS_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>, <code>INTERNET</code>):</strong> listing nearby access points, reading your current Wi-Fi SSID/IP locally for authorized LAN TCP checks, loading ads/consent in the free version, validating Google Play purchases, and manually syncing to your configured HTTPS webhook.</li>
+        <li><strong>Notifications &amp; Foreground Location Service (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> showing a visible persistent notification while you manually keep route monitoring active and alerting you if an unknown tracker matches across multiple points.</li>
+        <li><strong>Phone State (<code>READ_PHONE_STATE</code>):</strong> strictly local reading of the carrier name and mobile network generation (5G/4G/3G/2G) reported by the Android modem. <strong>It does not access or collect IMEI, IMSI, phone numbers, call logs, or contacts.</strong></li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> haptic proximity feedback for the Geiger radar and tactile alerts.</li>
+      </ul>
+
+      <h2>5. Advertising (Google AdMob), Consent (UMP / TCF v2.2) &amp; International Transfers</h2>
+      <p>
+        The free version displays ads through <strong>Google AdMob</strong> (banners and optional rewarded videos), operated by <strong>Google Ireland Limited</strong> (EEA, UK, and Switzerland) and <strong>Google LLC</strong> (United States). Google acts as an independent controller for processing within its advertising systems and, together with its partners, may process device identifiers (such as the Android Advertising ID <code>AD_ID</code>), IP address and derived coarse location, app and ad interactions, technical device data, and diagnostic signals to deliver and measure ads and prevent fraud. OrbiCore Labs does not access, collect, or store any of this data.
+      </p>
+      <p>
+        This processing may involve international data transfers to the United States safeguarded under the <em>EU-US Data Privacy Framework (DPF)</em> and European Commission Standard Contractual Clauses (SCCs).
+      </p>
+      <p>
+        In the European Economic Area (EEA), UK, and Switzerland, KRBS Radar uses Google's certified User Messaging Platform (<strong>UMP / TCF v2.2</strong>) before loading ads. Where regional regulations apply and you use the free version, a <em>Privacy Options</em> button is available in <em>Settings</em> so you can review or withdraw consent at any time.
+      </p>
+      <p>
+        If you purchase the one-time <strong>KRBS PRO</strong> license, all ads stop immediately and, once cached locally, the AdMob SDK is not initialized on subsequent launches (during the initial session prior to completing a first purchase or restoring a license after reinstalling, the SDK may initialize briefly until Google Play confirms your entitlement).
+      </p>
+      <p>Mandatory Google and ad-partner privacy resources:</p>
+      <ul>
+        <li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a></li>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+        <li>Google AdMob ad technology providers: <a href="https://support.google.com/admob/answer/9012903" target="_blank" rel="noopener noreferrer">support.google.com/admob/answer/9012903</a></li>
+        <li>Google Ads personalization settings: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+      </ul>
+
+      <h2>6. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        The one-time lifetime license <code>kbrs_pro_lifetime</code> (<strong>KRBS PRO</strong>) is processed exclusively by <strong>Google Play</strong> (Google Ireland Limited / Google LLC) as an independent controller for the transaction. OrbiCore Labs never accesses, collects, or stores payment cards or banking information; the app only checks Google Play's license entitlement status on your device to unlock and restore PRO features.
+      </p>
+
+      <h2>7. Legal Bases for Processing (GDPR &amp; LSSI-CE)</h2>
+      <ul>
+        <li><strong>Personal or household exemption (Art. 2(2)(c) GDPR / Art. 2.2.a Spanish LOPDGDD):</strong> applies to private, non-disseminated use by an individual of local detection tools on their own device, where OrbiCore Labs performs no data processing.</li>
+        <li><strong>Performance of a contract / service (Art. 6(1)(b) GDPR):</strong> local verification of the <code>kbrs_pro_lifetime</code> purchase via Google Play Billing and handling of support inquiries.</li>
+        <li><strong>Consent (Art. 6(1)(a) GDPR &amp; Art. 22.2 Spanish LSSI-CE):</strong> integration of personalized ads via Google AdMob (through UMP/TCF v2.2) in the free version and runtime Android permissions.</li>
+        <li><strong>Legitimate interests (Art. 6(1)(f) GDPR):</strong> ad fraud prevention and basic technical ad measurement in the free version.</li>
+        <li><strong>Legal obligation (Art. 6(1)(c) GDPR):</strong> compliance with applicable statutory and tax obligations.</li>
+      </ul>
+
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Local RF &amp; route SQLite logs (<code>scanned_devices</code>, <code>wardriving_logs</code>):</strong> retained locally on your phone until you tap <em>Settings &gt; Purge all stored data</em> or uninstall the app. Anti-tracking correlation inspects a rolling 14-day window (up to 20,000 rows) without automatically deleting older rows.</li>
+        <li><strong>In-memory RAM cache:</strong> capped at 500 devices and cleared when clearing memory or closing the app.</li>
+        <li><strong>Local preferences (<code>system_settings</code>):</strong> language, configured webhook URL, and local PRO flag persist when purging scan logs and are erased when you clear app storage in Android Settings or uninstall the app.</li>
+        <li><strong>Exported CSV/JSON files:</strong> created in the app's temporary cache directory and retained until Android or the user clears the app cache.</li>
+        <li><strong>Advertising &amp; billing data (Google AdMob / Google Play):</strong> retained according to Google's retention policies.</li>
+        <li><strong>Support emails:</strong> kept only as long as necessary to address your inquiry and comply with legal obligations.</li>
+      </ul>
+
+      <h2>9. Your Data Protection Rights (GDPR &amp; Spanish LOPDGDD)</h2>
+      <p>
+        You may exercise your rights of <strong>access, rectification, erasure, restriction of processing, data portability</strong> (also available directly via local CSV/JSON export), <strong>objection</strong>, and <strong>withdrawal of consent</strong> at any time by contacting <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <p>
+        OrbiCore Labs does not perform automated individual decision-making producing legal effects. You also have the right to lodge a complaint with the <strong>Spanish Data Protection Agency (AEPD)</strong> at <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a> or with your local EEA or UK (ICO) supervisory authority.
+      </p>
+
+      <h2>10. Notice for U.S. / California Residents (CCPA / CPRA)</h2>
+      <p>
+        In the preceding 12 months, OrbiCore Labs has not collected personal data on developer servers and has not sold personal information for monetary consideration. However, in the free version, Google AdMob and its partners may process device identifiers (<code>AD_ID</code>), IP-derived coarse location, and ad interactions, which may constitute <em>&ldquo;sharing&rdquo;</em> for cross-context behavioral advertising under California law (CCPA/CPRA), while Google Play processes payment details for in-app purchases.
+      </p>
+      <p>
+        Residents of California (and U.S. states with comparable privacy laws) have the right to know, delete, correct, be free from discrimination, and <em>Opt-Out of Sale/Sharing</em>. You can opt out at any time via:
+      </p>
+      <ul>
+        <li><em>Settings &gt; Privacy Options</em> inside the app (when applicable to your region).</li>
+        <li>Android device settings: <em>Settings &gt; Privacy &gt; Ads</em> (reset or delete your Advertising ID).</li>
+        <li>Google Ads Settings at <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a>.</li>
+        <li>Upgrading to <strong>KRBS PRO</strong> (removes all ads) or emailing <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.</li>
+      </ul>
+
+      <h2>11. Children's Privacy, Security &amp; Policy Updates</h2>
+      <p>
+        <strong>Children:</strong> KRBS Radar is intended for adult users (18+) and is not directed at children under 13 (COPPA), under 14 in Spain (Art. 7 LOPDGDD), or under 16 in other EEA Member States where that threshold applies. If you believe a child has emailed us personal information, please contact <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a> for immediate deletion.
+      </p>
+      <p>
+        <strong>Security:</strong> the app enforces encrypted transport (<code>usesCleartextTraffic="false"</code>), disables automatic Android cloud backups (<code>allowBackup="false"</code>), and keeps scan logs strictly within Android's private app sandbox with no intermediary backend.
+      </p>
+      <p>
+        <strong>Updates:</strong> we may update this Privacy Policy to reflect legal or technical changes. The current version will always be published with its revision date at <a href="https://orbicorelabs.github.io/privacy-policy-krbs.html">https://orbicorelabs.github.io/privacy-policy-krbs.html</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
