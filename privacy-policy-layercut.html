@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad / Privacy Policy — LayerCut</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1115;
+      --surface: #181b21;
+      --surface-alt: #1f242d;
+      --border: #252a34;
+      --accent: #3b82f6;
+      --accent-soft: #93c5fd;
+      --text: #f2f4f8;
+      --muted: #9aa3b2;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    nav.lang-nav {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    nav.lang-nav a {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--accent-soft);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    nav.lang-nav a:hover {
+      border-color: var(--accent);
+    }
+    h1 {
+      color: var(--text);
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+    h2 {
+      color: var(--accent-soft);
+      margin-top: 28px;
+      font-size: 1.12rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent-soft);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+    }
+    code {
+      background: #141820;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--accent-soft);
+      font-size: 0.88em;
+    }
+    .lang-divider {
+      margin: 44px 0 32px;
+      border: 0;
+      border-top: 2px dashed var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="lang-nav" aria-label="Idioma / Language">
+      <a href="#es">Español (ES)</a>
+      <a href="#en">English (EN)</a>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- ESPAÑOL                                                               -->
+    <!-- ===================================================================== -->
+    <section id="es" lang="es">
+      <h1>Política de Privacidad — LayerCut</h1>
+      <div class="meta">
+        <strong>Responsable / Titular de la aplicación:</strong> OrbiCore Labs (España, Unión Europea)<br />
+        <strong>Aplicación:</strong> LayerCut (<code>com.layercut.app</code>)<br />
+        <strong>Correo de contacto y privacidad:</strong> <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a><br />
+        <strong>URL oficial:</strong> <a href="https://orbicorelabs.github.io/privacy-policy-layercut.html">https://orbicorelabs.github.io/privacy-policy-layercut.html</a><br />
+        <strong>Última actualización:</strong> 29 de diciembre de 2026
+      </div>
+
+      <h2>1. Procesamiento local (Offline-First) y alcance de responsabilidad</h2>
+      <p>
+        <strong>LayerCut</strong> está diseñada para editar, recortar fondos y componer imágenes por capas directamente en tu dispositivo Android, sin cuentas de usuario ni servidores propios de OrbiCore Labs que reciban tus fotos, recortes o proyectos.
+      </p>
+      <p>
+        <strong>Alcance estricto de responsabilidad:</strong> OrbiCore Labs no accede, recopila ni almacena fotografías, recortes, identificadores publicitarios ni datos bancarios. La intervención de OrbiCore Labs se limita exclusivamente a: (i) integrar los servicios de <strong>Google AdMob / UMP</strong> en la versión gratuita (recabando el consentimiento previo en el dispositivo), (ii) consultar localmente la confirmación de licencia única de <strong>Google Play Billing</strong>, y (iii) atender las consultas enviadas a <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <ul>
+        <li><strong>Imágenes y proyectos guardados solo en tu dispositivo:</strong> los proyectos y borradores (<code>filesDir/drafts/</code>), así como tus preferencias locales (idioma, estado de licencia PRO y contadores de uso diario gratuito de IA / exportación HD), permanecen en el almacenamiento privado de la app en tu teléfono. OrbiCore Labs no tiene acceso a ellos.</li>
+        <li><strong>Copia de seguridad opcional del sistema Android:</strong> Android puede incluir la carpeta local <code>drafts/</code> en la copia de seguridad automática o transferencia entre dispositivos controlada por tu cuenta de Google. OrbiCore Labs no recibe ni puede acceder a dicha copia.</li>
+      </ul>
+
+      <h2>2. IA local en el dispositivo (Google ML Kit Subject Segmentation)</h2>
+      <p>
+        La herramienta <em>IA Auto</em> y la protección inteligente de bordes del pincel <em>Borde</em> utilizan <strong>Google ML Kit Subject Segmentation</strong> (Google Play Services) para segmentar sujetos <strong>íntegramente en el propio dispositivo</strong>. Tus fotografías nunca se envían a la nube ni a servidores externos para ser recortadas.
+      </p>
+      <p>
+        Google Play Services puede emplear conexión a red y diagnósticos técnicos básicos exclusivamente para descargar, actualizar y mantener el modelo neuronal local en tu dispositivo.
+      </p>
+
+      <h2>3. Acceso a imágenes, exportación y compartir</h2>
+      <ul>
+        <li><strong>Selector de Fotos del sistema (Android Photo Picker):</strong> LayerCut solo accede a las imágenes que seleccionas explícitamente. No solicita permisos amplios de lectura/escritura sobre toda tu galería.</li>
+        <li><strong>Exportación con <code>MediaStore</code>:</strong> las imágenes finales (PNG, JPEG o WebP) se guardan en la galería de tu dispositivo mediante la API oficial de Android <code>MediaStore</code>.</li>
+        <li><strong>Compartir nativo (<code>FileProvider</code>):</strong> solo si pulsas manualmente <em>Compartir</em>, la app comparte el archivo exportado temporal con la aplicación que tú elijas mediante la hoja de compartir del sistema.</li>
+      </ul>
+
+      <h2>4. Permisos solicitados y finalidad</h2>
+      <ul>
+        <li><strong>ID de publicidad (<code>com.google.android.gms.permission.AD_ID</code> / <code>ACCESS_ADSERVICES_AD_ID</code>):</strong> utilizado únicamente en la versión gratuita por Google AdMob para servir, medir y limitar anuncios según el consentimiento otorgado.</li>
+        <li><strong>Red e Internet (dependencia de Google Play Services / AdMob / Billing):</strong> empleados para descargar/mantener el modelo local de ML Kit, gestionar el consentimiento UMP, cargar anuncios en la versión gratuita y validar compras únicas en Google Play.</li>
+      </ul>
+
+      <h2>5. Publicidad (Google AdMob), Consentimiento (UMP / TCF v2.2) y transferencias internacionales</h2>
+      <p>
+        La versión gratuita muestra un <strong>banner adaptativo</strong> en la pantalla de inicio y <strong>anuncios bonificados (recompensados) opcionales</strong> para desbloquear usos adicionales de <em>IA Auto</em> o exportación en alta resolución (2048 px / 4096 px), operados por <strong>Google Ireland Limited</strong> (EEE, Reino Unido y Suiza) y <strong>Google LLC</strong> (Estados Unidos). Google actúa como responsable independiente de los tratamientos realizados en sus propios sistemas publicitarios y, junto con sus socios, puede tratar identificadores del dispositivo (como el ID de publicidad de Android <code>AD_ID</code>), dirección IP y ubicación aproximada derivada, interacciones con los anuncios, datos técnicos del dispositivo y métricas de diagnóstico para servir y medir publicidad y prevenir fraude. OrbiCore Labs no accede, recopila ni almacena dichos datos.
+      </p>
+      <p>
+        Estos tratamientos pueden implicar transferencias internacionales de datos a Estados Unidos amparadas en el <em>EU-US Data Privacy Framework (DPF)</em> y en las Cláusulas Contractuales Tipo (SCC) aprobadas por la Comisión Europea.
+      </p>
+      <p>
+        En el Espacio Económico Europeo (EEE), Reino Unido y Suiza, LayerCut integra la plataforma certificada de gestión de consentimiento de Google (<strong>UMP / TCF v2.2</strong>) antes de cargar anuncios. Cuando la normativa regional resulta aplicable, puedes revisar o modificar tu consentimiento en cualquier momento desde <em>Ajustes &gt; Privacidad de anuncios</em>.
+      </p>
+      <p>
+        Si adquieres la licencia única <strong>LayerCut Pro</strong>, todos los anuncios (banner y vídeos bonificados) se desactivan y ocultan de inmediato en toda la aplicación.
+      </p>
+      <p>Información y controles obligatorios de Google y sus socios:</p>
+      <ul>
+        <li>Cómo utiliza Google la información de apps que usan sus servicios: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a></li>
+        <li>Política de privacidad de Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+        <li>Proveedores de tecnología publicitaria de Google AdMob: <a href="https://support.google.com/admob/answer/9012903" target="_blank" rel="noopener noreferrer">support.google.com/admob/answer/9012903</a></li>
+        <li>Configuración de personalización de anuncios de Google: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+      </ul>
+
+      <h2>6. Compras integradas (Google Play Billing)</h2>
+      <p>
+        La licencia única <code>layercut_pro_lifetime</code> (<strong>LayerCut Pro</strong>) se procesa íntegramente por <strong>Google Play</strong> (Google Ireland Limited / Google LLC) como responsable independiente de la transacción. OrbiCore Labs no accede, recopila ni almacena datos de tarjetas ni información bancaria; la app únicamente consulta a Google Play la confirmación del estado de compra para desbloquear y restaurar las funciones PRO en tu dispositivo.
+      </p>
+
+      <h2>7. Bases jurídicas del tratamiento (RGPD y LSSI-CE)</h2>
+      <ul>
+        <li><strong>Ejecución del servicio / contrato (Art. 6.1.b RGPD):</strong> verificación local de la compra única <code>layercut_pro_lifetime</code> mediante Google Play Billing y atención de consultas de soporte.</li>
+        <li><strong>Consentimiento (Art. 6.1.a RGPD y Art. 22.2 LSSI-CE):</strong> carga de anuncios personalizados de Google AdMob (mediante UMP/TCF v2.2) en la versión gratuita.</li>
+        <li><strong>Interés legítimo (Art. 6.1.f RGPD):</strong> prevención de fraude y medición técnica básica asociada a los anuncios y a la descarga del modelo local de ML Kit.</li>
+        <li><strong>Obligación legal (Art. 6.1.c RGPD):</strong> cumplimiento de obligaciones legales o fiscales aplicables.</li>
+      </ul>
+
+      <h2>8. Plazos de conservación y eliminación de datos</h2>
+      <ul>
+        <li><strong>Proyectos locales (<code>filesDir/drafts/</code>):</strong> se conservan en tu teléfono hasta que los elimines desde <em>Tus proyectos</em>, borres los datos de la app en Ajustes de Android o desinstales LayerCut.</li>
+        <li><strong>Preferencias y cuotas locales:</strong> el idioma, el estado de licencia PRO y los contadores locales se borran al eliminar los datos de la app o desinstalarla.</li>
+        <li><strong>Archivos temporales de exportación:</strong> permanecen en la caché de la app hasta que Android o el usuario borren la caché.</li>
+        <li><strong>Datos de publicidad, ML Kit y compras (Google):</strong> se conservan conforme a las políticas de retención de Google.</li>
+        <li><strong>Consultas de soporte por correo:</strong> se conservan únicamente el tiempo necesario para responder a tu solicitud y cumplir plazos legales aplicables.</li>
+      </ul>
+
+      <h2>9. Derechos del usuario (RGPD y LOPDGDD)</h2>
+      <p>
+        Puedes ejercer tus derechos de <strong>acceso, rectificación, supresión, limitación del tratamiento, portabilidad, oposición</strong> y <strong>retirada del consentimiento</strong> en cualquier momento escribiendo a <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <p>
+        OrbiCore Labs no adopta decisiones individuales automatizadas con efectos jurídicos sobre los usuarios. Si consideras que el tratamiento de tus datos no se ajusta a la normativa, tienes derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> en <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a> o ante la autoridad de control competente de tu país en el EEE o Reino Unido (ICO).
+      </p>
+
+      <h2>10. Aviso para residentes en Estados Unidos / California (CCPA / CPRA)</h2>
+      <p>
+        En los últimos 12 meses, OrbiCore Labs no ha recopilado fotografías ni datos personales en servidores propios ni ha vendido datos personales por compensación económica. No obstante, en la versión gratuita, Google AdMob y sus socios pueden tratar identificadores de dispositivo (<code>AD_ID</code>), ubicación aproximada derivada de IP e interacciones con anuncios, lo que puede considerarse <em>&ldquo;sharing&rdquo;</em> (publicidad conductual entre contextos) bajo la ley de California (CCPA/CPRA), mientras que Google Play procesa la información de pago de compras integradas.
+      </p>
+      <p>
+        Los residentes en California (y otros estados de EE. UU. con leyes equivalentes) pueden ejercer sus derechos de acceso, eliminación, corrección y <em>Opt-Out of Sale/Sharing</em> en cualquier momento mediante:
+      </p>
+      <ul>
+        <li>El botón <em>Ajustes &gt; Privacidad de anuncios</em> dentro de la app (cuando esté disponible para tu región).</li>
+        <li>Los ajustes de tu dispositivo Android: <em>Ajustes &gt; Privacidad &gt; Anuncios</em> (restablecer o eliminar el ID de publicidad).</li>
+        <li>La configuración de anuncios de Google en <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a>.</li>
+        <li>La actualización a <strong>LayerCut Pro</strong> (elimina toda la publicidad) o contactando con <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.</li>
+      </ul>
+
+      <h2>11. Privacidad de menores y cambios en esta política</h2>
+      <p>
+        <strong>Menores:</strong> LayerCut no está dirigida a menores de 13 años (COPPA), menores de 14 años en España (Art. 7 LOPDGDD) ni menores de 16 años en otros Estados del EEE donde aplique dicho umbral. Si detectas que un menor nos ha facilitado datos de contacto, escríbenos a <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a> para eliminarlos de inmediato.
+      </p>
+      <p>
+        <strong>Cambios en esta política:</strong> podremos actualizar este documento ante cambios legales o técnicos. La versión vigente estará siempre publicada con su fecha de actualización en <a href="https://orbicorelabs.github.io/privacy-policy-layercut.html">https://orbicorelabs.github.io/privacy-policy-layercut.html</a>.
+      </p>
+    </section>
+
+    <hr class="lang-divider" />
+
+    <!-- ===================================================================== -->
+    <!-- ENGLISH                                                               -->
+    <!-- ===================================================================== -->
+    <section id="en" lang="en">
+      <h1>Privacy Policy — LayerCut</h1>
+      <div class="meta">
+        <strong>Data Controller / App Publisher:</strong> OrbiCore Labs (Spain, European Union)<br />
+        <strong>Application:</strong> LayerCut (<code>com.layercut.app</code>)<br />
+        <strong>Support &amp; Privacy Contact:</strong> <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a><br />
+        <strong>Official URL:</strong> <a href="https://orbicorelabs.github.io/privacy-policy-layercut.html">https://orbicorelabs.github.io/privacy-policy-layercut.html</a><br />
+        <strong>Last updated:</strong> December 29, 2026
+      </div>
+
+      <h2>1. Local-First Processing &amp; Scope of Responsibility</h2>
+      <p>
+        <strong>LayerCut</strong> is designed to edit, remove backgrounds, and compose layered images directly on your Android device without user accounts and without OrbiCore Labs-operated backend servers receiving your photos, cutouts, or projects.
+      </p>
+      <p>
+        <strong>Strict Scope of Responsibility:</strong> OrbiCore Labs does not access, collect, or store photographs, cutouts, advertising identifiers, or banking details. OrbiCore Labs' role is strictly limited to: (i) integrating <strong>Google AdMob / UMP</strong> in the free version (collecting prior consent on-device), (ii) checking local entitlement confirmation from <strong>Google Play Billing</strong> for the one-time PRO license, and (iii) replying to support inquiries sent to <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <ul>
+        <li><strong>Images &amp; projects stored only on your device:</strong> saved projects and drafts (<code>filesDir/drafts/</code>), along with your local preferences (language, PRO license flag, and daily free AI / HD export counters), stay inside the app's private storage on your phone. OrbiCore Labs has no access to them.</li>
+        <li><strong>Optional Android system backup:</strong> Android may include the local <code>drafts/</code> folder in automatic cloud backup or device-to-device transfer managed by your Google account. OrbiCore Labs never receives and cannot access that backup.</li>
+      </ul>
+
+      <h2>2. On-Device AI (Google ML Kit Subject Segmentation)</h2>
+      <p>
+        The <em>AI Auto</em> tool and the smart subject barrier in the <em>Edge</em> brush use <strong>Google ML Kit Subject Segmentation</strong> (Google Play Services) to segment subjects <strong>entirely on your device</strong>. Your photos are never uploaded to the cloud or external servers for cutout processing.
+      </p>
+      <p>
+        Google Play Services may use network access and basic technical diagnostics strictly to download, update, and maintain the local on-device neural model.
+      </p>
+
+      <h2>3. Image Access, Export &amp; Sharing</h2>
+      <ul>
+        <li><strong>Android Photo Picker:</strong> LayerCut only accesses the specific images you explicitly choose. It does not request broad read/write storage permissions across your gallery.</li>
+        <li><strong>Export via <code>MediaStore</code>:</strong> final images (PNG, JPEG, or WebP) are saved to your device gallery using Android's official <code>MediaStore</code> API.</li>
+        <li><strong>Native Sharing (<code>FileProvider</code>):</strong> only when you manually tap <em>Share</em>, the app shares the temporary exported file with the app you pick via the system share sheet.</li>
+      </ul>
+
+      <h2>4. Permissions Requested &amp; Purpose</h2>
+      <ul>
+        <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code> / <code>ACCESS_ADSERVICES_AD_ID</code>):</strong> used solely in the free version by Google AdMob to deliver, measure, and cap ads according to your consent choices.</li>
+        <li><strong>Network &amp; Internet (Google Play Services / AdMob / Billing dependencies):</strong> used to download/maintain the local ML Kit model, manage UMP consent, load ads in the free version, and validate one-time purchases via Google Play.</li>
+      </ul>
+
+      <h2>5. Advertising (Google AdMob), Consent (UMP / TCF v2.2) &amp; International Transfers</h2>
+      <p>
+        The free version displays an <strong>adaptive banner</strong> on the Home screen and <strong>optional rewarded ads</strong> to unlock extra <em>AI Auto</em> uses or HD export (2048 px / 4096 px), operated by <strong>Google Ireland Limited</strong> (EEA, UK, and Switzerland) and <strong>Google LLC</strong> (United States). Google acts as an independent controller for processing within its advertising systems and, together with its partners, may process device identifiers (such as the Android Advertising ID <code>AD_ID</code>), IP address and derived coarse location, ad interactions, technical device data, and diagnostic signals to serve and measure ads and prevent fraud. OrbiCore Labs does not access, collect, or store any of this data.
+      </p>
+      <p>
+        This processing may involve international data transfers to the United States safeguarded under the <em>EU-US Data Privacy Framework (DPF)</em> and European Commission Standard Contractual Clauses (SCCs).
+      </p>
+      <p>
+        In the European Economic Area (EEA), UK, and Switzerland, LayerCut uses Google's certified User Messaging Platform (<strong>UMP / TCF v2.2</strong>) before loading ads. Where regional regulations apply, you can review or modify your consent at any time under <em>Settings &gt; Ad privacy preferences</em>.
+      </p>
+      <p>
+        If you purchase the one-time <strong>LayerCut Pro</strong> license, all ads (banner and rewarded videos) are disabled and hidden immediately across the entire app.
+      </p>
+      <p>Mandatory Google and ad-partner privacy resources:</p>
+      <ul>
+        <li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a></li>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+        <li>Google AdMob ad technology providers: <a href="https://support.google.com/admob/answer/9012903" target="_blank" rel="noopener noreferrer">support.google.com/admob/answer/9012903</a></li>
+        <li>Google Ads personalization settings: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+      </ul>
+
+      <h2>6. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        The one-time lifetime license <code>layercut_pro_lifetime</code> (<strong>LayerCut Pro</strong>) is processed exclusively by <strong>Google Play</strong> (Google Ireland Limited / Google LLC) as an independent controller for the transaction. OrbiCore Labs never accesses, collects, or stores payment cards or banking information; the app only checks Google Play's purchase entitlement status on your device to unlock and restore PRO features.
+      </p>
+
+      <h2>7. Legal Bases for Processing (GDPR &amp; LSSI-CE)</h2>
+      <ul>
+        <li><strong>Performance of a contract / service (Art. 6(1)(b) GDPR):</strong> local verification of the <code>layercut_pro_lifetime</code> purchase via Google Play Billing and handling of support inquiries.</li>
+        <li><strong>Consent (Art. 6(1)(a) GDPR &amp; Art. 22.2 Spanish LSSI-CE):</strong> loading personalized ads via Google AdMob (through UMP/TCF v2.2) in the free version.</li>
+        <li><strong>Legitimate interests (Art. 6(1)(f) GDPR):</strong> ad fraud prevention and basic technical measurement related to ads and local ML Kit model delivery.</li>
+        <li><strong>Legal obligation (Art. 6(1)(c) GDPR):</strong> compliance with applicable statutory and tax obligations.</li>
+      </ul>
+
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Local projects (<code>filesDir/drafts/</code>):</strong> retained on your phone until you delete them from <em>Your projects</em>, clear app storage in Android Settings, or uninstall LayerCut.</li>
+        <li><strong>Local preferences &amp; counters:</strong> language, PRO flag, and daily counters are deleted when you clear app storage or uninstall the app.</li>
+        <li><strong>Temporary export files:</strong> remain in the app cache until Android or the user clears the cache.</li>
+        <li><strong>Advertising, ML Kit &amp; billing data (Google):</strong> retained according to Google's retention policies.</li>
+        <li><strong>Support emails:</strong> kept only as long as necessary to address your inquiry and comply with legal obligations.</li>
+      </ul>
+
+      <h2>9. Your Data Protection Rights (GDPR &amp; Spanish LOPDGDD)</h2>
+      <p>
+        You may exercise your rights of <strong>access, rectification, erasure, restriction of processing, data portability, objection</strong>, and <strong>withdrawal of consent</strong> at any time by contacting <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.
+      </p>
+      <p>
+        OrbiCore Labs does not perform automated individual decision-making producing legal effects. You also have the right to lodge a complaint with the <strong>Spanish Data Protection Agency (AEPD)</strong> at <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a> or with your local EEA or UK (ICO) supervisory authority.
+      </p>
+
+      <h2>10. Notice for U.S. / California Residents (CCPA / CPRA)</h2>
+      <p>
+        In the preceding 12 months, OrbiCore Labs has not collected photos or personal data on developer servers and has not sold personal information for monetary consideration. However, in the free version, Google AdMob and its partners may process device identifiers (<code>AD_ID</code>), IP-derived coarse location, and ad interactions, which may constitute <em>&ldquo;sharing&rdquo;</em> for cross-context behavioral advertising under California law (CCPA/CPRA), while Google Play processes payment details for in-app purchases.
+      </p>
+      <p>
+        Residents of California (and U.S. states with comparable privacy laws) have the right to know, delete, correct, and <em>Opt-Out of Sale/Sharing</em> at any time via:
+      </p>
+      <ul>
+        <li><em>Settings &gt; Ad privacy preferences</em> inside the app (when applicable to your region).</li>
+        <li>Android device settings: <em>Settings &gt; Privacy &gt; Ads</em> (reset or delete your Advertising ID).</li>
+        <li>Google Ads Settings at <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a>.</li>
+        <li>Upgrading to <strong>LayerCut Pro</strong> (removes all ads) or emailing <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>.</li>
+      </ul>
+
+      <h2>11. Children's Privacy &amp; Policy Updates</h2>
+      <p>
+        <strong>Children:</strong> LayerCut is not directed at children under 13 (COPPA), under 14 in Spain (Art. 7 LOPDGDD), or under 16 in other EEA Member States where that threshold applies. If you believe a child has emailed us personal information, please contact <a href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a> for immediate deletion.
+      </p>
+      <p>
+        <strong>Updates:</strong> we may update this Privacy Policy to reflect legal or technical changes. The current version will always be published with its revision date at <a href="https://orbicorelabs.github.io/privacy-policy-layercut.html">https://orbicorelabs.github.io/privacy-policy-layercut.html</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
