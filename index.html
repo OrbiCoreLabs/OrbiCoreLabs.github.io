@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrbiCore Labs — Software &amp; Herramientas</title>
+  <meta name="description" content="OrbiCore Labs: desarrollo de aplicaciones y utilidades diseñadas para facilitar el día a día." />
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: rgba(15, 23, 42, 0.72);
+      --border: rgba(56, 189, 248, 0.18);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(56, 189, 248, 0.14), transparent 38%),
+        radial-gradient(circle at 82% 75%, rgba(34, 197, 94, 0.11), transparent 40%),
+        linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 4rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      font-size: 1.05rem;
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.75);
+      animation: pulse 2.6s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.25); opacity: 0.7; }
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      background: rgba(56, 189, 248, 0.08);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .hero {
+      max-width: 720px;
+      margin-bottom: 3.5rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.3rem);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+      background: linear-gradient(135deg, #ffffff 30%, #7dd3fc 75%, #86efac 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 60ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 3rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      backdrop-filter: blur(10px);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.55);
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .card h2 {
+      font-size: 1.05rem;
+      margin-bottom: 0.45rem;
+      color: #f8fafc;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 1.5rem;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(34, 197, 94, 0.06));
+      border: 1px solid var(--border);
+    }
+
+    .contact-bar span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #041018;
+      background: linear-gradient(135deg, var(--accent), #7dd3fc);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.15rem;
+      border-radius: 10px;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ORBICORE LABS</span>
+      </div>
+      <span class="badge">Software &amp; Mobile Utilities</span>
+    </header>
+
+    <section class="hero">
+      <h1>Tecnología práctica diseñada para facilitar el día a día.</h1>
+      <p>
+        En OrbiCore Labs creamos aplicaciones y herramientas ligeras, claras y fiables,
+        pensadas para resolver necesidades reales sin complicaciones innecesarias.
+      </p>
+    </section>
+
+    <section class="grid" aria-label="Pilares de desarrollo">
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#9889;</div>
+        <h2>Diseño funcional</h2>
+        <p>Interfaces directas y limpias para que cualquier herramienta sea intuitiva desde el primer uso.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#128274;</div>
+        <h2>Privacidad primero</h2>
+        <p>Procesamiento local siempre que es posible y respeto estricto por los datos del usuario.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#128241;</div>
+        <h2>Rendimiento real</h2>
+        <p>Aplicaciones optimizadas para funcionar con fluidez, bajo consumo y máxima estabilidad.</p>
+      </article>
+    </section>
+
+    <section class="contact-bar">
+      <span>¿Tienes alguna consulta, sugerencia o soporte técnico?</span>
+      <a class="btn" href="mailto:orbicorelabs@gmail.com">orbicorelabs@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> OrbiCore Labs &middot;
+    <a href="mailto:orbicorelabs@gmail.com">Contacto</a>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
